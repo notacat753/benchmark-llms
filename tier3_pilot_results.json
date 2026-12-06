@@ -1,0 +1,6589 @@
+{
+  "mode": "bank",
+  "timestamp": "2026-11-26T14:08:30.330275+00:00",
+  "bank_file": "tier3_pilot_bank.json",
+  "bank_metadata": {
+    "created_at": "2026-11-26T13:25:53.506034+00:00",
+    "seed": 42,
+    "questions_per_level": 15,
+    "tiers": [
+      3
+    ],
+    "tier1_lengths": [],
+    "tier2_depths": [],
+    "tier3_vars": [
+      4,
+      5
+    ],
+    "tier3_ratios": [
+      1.5,
+      2.5,
+      3.5,
+      4.26,
+      6.0
+    ],
+    "total_questions": 150
+  },
+  "tiers": [
+    3
+  ],
+  "repeats": 1,
+  "system_prompt": "",
+  "results": [
+    {
+      "timestamp": "2026-11-26T13:26:38.621742+00:00",
+      "model": "llama3.1:8b",
+      "local_model": true,
+      "system_prompt": "",
+      "repeats": 1,
+      "warmup_time_sec": 4.4855,
+      "tally": [
+        61,
+        78,
+        11
+      ],
+      "total": 150,
+      "accuracy_pct": 40.67,
+      "avg_time_sec": 0.2703,
+      "per_tier": {
+        "3": {
+          "tally": [
+            61,
+            78,
+            11
+          ],
+          "correct": 61,
+          "incorrect": 78,
+          "illegible": 11,
+          "total": 150,
+          "accuracy_pct": 40.67,
+          "avg_time_sec": 0.2703
+        }
+      },
+      "per_level": [
+        {
+          "tally": [
+            13,
+            1,
+            1
+          ],
+          "correct": 13,
+          "incorrect": 1,
+          "illegible": 1,
+          "total": 15,
+          "accuracy_pct": 86.67,
+          "avg_time_sec": 0.2459,
+          "tier": 3,
+          "label": "v=4, r=1.5 (6c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          }
+        },
+        {
+          "tally": [
+            7,
+            8,
+            0
+          ],
+          "correct": 7,
+          "incorrect": 8,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 46.67,
+          "avg_time_sec": 0.227,
+          "tier": 3,
+          "label": "v=4, r=2.5 (10c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          }
+        },
+        {
+          "tally": [
+            7,
+            8,
+            0
+          ],
+          "correct": 7,
+          "incorrect": 8,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 46.67,
+          "avg_time_sec": 0.2355,
+          "tier": 3,
+          "label": "v=4, r=3.5 (14c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          }
+        },
+        {
+          "tally": [
+            4,
+            10,
+            1
+          ],
+          "correct": 4,
+          "incorrect": 10,
+          "illegible": 1,
+          "total": 15,
+          "accuracy_pct": 26.67,
+          "avg_time_sec": 0.2348,
+          "tier": 3,
+          "label": "v=4, r=4.26 (17c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          }
+        },
+        {
+          "tally": [
+            3,
+            12,
+            0
+          ],
+          "correct": 3,
+          "incorrect": 12,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 20.0,
+          "avg_time_sec": 0.2491,
+          "tier": 3,
+          "label": "v=4, r=6 (24c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          }
+        },
+        {
+          "tally": [
+            11,
+            3,
+            1
+          ],
+          "correct": 11,
+          "incorrect": 3,
+          "illegible": 1,
+          "total": 15,
+          "accuracy_pct": 73.33,
+          "avg_time_sec": 0.2458,
+          "tier": 3,
+          "label": "v=5, r=1.5 (7c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          }
+        },
+        {
+          "tally": [
+            7,
+            6,
+            2
+          ],
+          "correct": 7,
+          "incorrect": 6,
+          "illegible": 2,
+          "total": 15,
+          "accuracy_pct": 46.67,
+          "avg_time_sec": 0.254,
+          "tier": 3,
+          "label": "v=5, r=2.5 (12c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          }
+        },
+        {
+          "tally": [
+            2,
+            12,
+            1
+          ],
+          "correct": 2,
+          "incorrect": 12,
+          "illegible": 1,
+          "total": 15,
+          "accuracy_pct": 13.33,
+          "avg_time_sec": 0.2665,
+          "tier": 3,
+          "label": "v=5, r=3.5 (17c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          }
+        },
+        {
+          "tally": [
+            5,
+            7,
+            3
+          ],
+          "correct": 5,
+          "incorrect": 7,
+          "illegible": 3,
+          "total": 15,
+          "accuracy_pct": 33.33,
+          "avg_time_sec": 0.3119,
+          "tier": 3,
+          "label": "v=5, r=4.26 (21c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          }
+        },
+        {
+          "tally": [
+            2,
+            11,
+            2
+          ],
+          "correct": 2,
+          "incorrect": 11,
+          "illegible": 2,
+          "total": 15,
+          "accuracy_pct": 13.33,
+          "avg_time_sec": 0.4326,
+          "tier": 3,
+          "label": "v=5, r=6 (30c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          }
+        }
+      ],
+      "records": [
+        {
+          "id": "t3_v4_r1.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2282
+        },
+        {
+          "id": "t3_v4_r1.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2238
+        },
+        {
+          "id": "t3_v4_r1.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x4=True, x1=True, x2=False, x3=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2221
+        },
+        {
+          "id": "t3_v4_r1.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2286
+        },
+        {
+          "id": "t3_v4_r1.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2248
+        },
+        {
+          "id": "t3_v4_r1.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2238
+        },
+        {
+          "id": "t3_v4_r1.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2244
+        },
+        {
+          "id": "t3_v4_r1.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2196
+        },
+        {
+          "id": "t3_v4_r1.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2209
+        },
+        {
+          "id": "t3_v4_r1.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2212
+        },
+        {
+          "id": "t3_v4_r1.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2189
+        },
+        {
+          "id": "t3_v4_r1.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2166
+        },
+        {
+          "id": "t3_v4_r1.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2199
+        },
+        {
+          "id": "t3_v4_r1.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2208
+        },
+        {
+          "id": "t3_v4_r1.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x3=True, x2=True, x1=False\nx3=True, x2=False, x1=True\nx3=True, x2=False, x1=False\nx3=False, x2=True, x1=False\nx3=False, x2=False, x1=True\nx3=False, x2=False, x1=False",
+          "verdict": "illegible",
+          "elapsed_sec": 0.5747
+        },
+        {
+          "id": "t3_v4_r2.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.226
+        },
+        {
+          "id": "t3_v4_r2.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2268
+        },
+        {
+          "id": "t3_v4_r2.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2237
+        },
+        {
+          "id": "t3_v4_r2.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2291
+        },
+        {
+          "id": "t3_v4_r2.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2285
+        },
+        {
+          "id": "t3_v4_r2.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2266
+        },
+        {
+          "id": "t3_v4_r2.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2253
+        },
+        {
+          "id": "t3_v4_r2.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2266
+        },
+        {
+          "id": "t3_v4_r2.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2287
+        },
+        {
+          "id": "t3_v4_r2.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.227
+        },
+        {
+          "id": "t3_v4_r2.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2264
+        },
+        {
+          "id": "t3_v4_r2.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2269
+        },
+        {
+          "id": "t3_v4_r2.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2275
+        },
+        {
+          "id": "t3_v4_r2.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2267
+        },
+        {
+          "id": "t3_v4_r2.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.23
+        },
+        {
+          "id": "t3_v4_r3.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.238
+        },
+        {
+          "id": "t3_v4_r3.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2366
+        },
+        {
+          "id": "t3_v4_r3.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2384
+        },
+        {
+          "id": "t3_v4_r3.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.241
+        },
+        {
+          "id": "t3_v4_r3.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2363
+        },
+        {
+          "id": "t3_v4_r3.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2355
+        },
+        {
+          "id": "t3_v4_r3.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2393
+        },
+        {
+          "id": "t3_v4_r3.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2333
+        },
+        {
+          "id": "t3_v4_r3.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2382
+        },
+        {
+          "id": "t3_v4_r3.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2355
+        },
+        {
+          "id": "t3_v4_r3.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2362
+        },
+        {
+          "id": "t3_v4_r3.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2324
+        },
+        {
+          "id": "t3_v4_r3.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2303
+        },
+        {
+          "id": "t3_v4_r3.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2299
+        },
+        {
+          "id": "t3_v4_r3.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2316
+        },
+        {
+          "id": "t3_v4_r4.26_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.234
+        },
+        {
+          "id": "t3_v4_r4.26_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2359
+        },
+        {
+          "id": "t3_v4_r4.26_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.235
+        },
+        {
+          "id": "t3_v4_r4.26_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2367
+        },
+        {
+          "id": "t3_v4_r4.26_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.237
+        },
+        {
+          "id": "t3_v4_r4.26_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.236
+        },
+        {
+          "id": "t3_v4_r4.26_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2344
+        },
+        {
+          "id": "t3_v4_r4.26_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2388
+        },
+        {
+          "id": "t3_v4_r4.26_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2355
+        },
+        {
+          "id": "t3_v4_r4.26_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2394
+        },
+        {
+          "id": "t3_v4_r4.26_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2403
+        },
+        {
+          "id": "t3_v4_r4.26_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2359
+        },
+        {
+          "id": "t3_v4_r4.26_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False",
+          "verdict": "illegible",
+          "elapsed_sec": 0.2117
+        },
+        {
+          "id": "t3_v4_r4.26_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2363
+        },
+        {
+          "id": "t3_v4_r4.26_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2348
+        },
+        {
+          "id": "t3_v4_r6_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2468
+        },
+        {
+          "id": "t3_v4_r6_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x4=True, x3=False, x2=True, x1=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2475
+        },
+        {
+          "id": "t3_v4_r6_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2475
+        },
+        {
+          "id": "t3_v4_r6_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2501
+        },
+        {
+          "id": "t3_v4_r6_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2467
+        },
+        {
+          "id": "t3_v4_r6_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2501
+        },
+        {
+          "id": "t3_v4_r6_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2476
+        },
+        {
+          "id": "t3_v4_r6_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2477
+        },
+        {
+          "id": "t3_v4_r6_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2484
+        },
+        {
+          "id": "t3_v4_r6_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2468
+        },
+        {
+          "id": "t3_v4_r6_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.25
+        },
+        {
+          "id": "t3_v4_r6_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2507
+        },
+        {
+          "id": "t3_v4_r6_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2521
+        },
+        {
+          "id": "t3_v4_r6_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2519
+        },
+        {
+          "id": "t3_v4_r6_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2531
+        },
+        {
+          "id": "t3_v5_r1.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2535
+        },
+        {
+          "id": "t3_v5_r1.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x5=False, x4=True, x3=False, x2=True, x1=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2452
+        },
+        {
+          "id": "t3_v5_r1.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x4=False, x3=True, x2=True, x1=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2469
+        },
+        {
+          "id": "t3_v5_r1.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2466
+        },
+        {
+          "id": "t3_v5_r1.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2456
+        },
+        {
+          "id": "t3_v5_r1.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x3=True, x4=False, x5=True",
+          "verdict": "illegible",
+          "elapsed_sec": 0.1976
+        },
+        {
+          "id": "t3_v5_r1.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2479
+        },
+        {
+          "id": "t3_v5_r1.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2517
+        },
+        {
+          "id": "t3_v5_r1.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2485
+        },
+        {
+          "id": "t3_v5_r1.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x5=True, x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2495
+        },
+        {
+          "id": "t3_v5_r1.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x3=True, x4=True, x5=False, x1=False, x2=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2467
+        },
+        {
+          "id": "t3_v5_r1.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2502
+        },
+        {
+          "id": "t3_v5_r1.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x3=True, x4=True, x5=False, x1=True, x2=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2493
+        },
+        {
+          "id": "t3_v5_r1.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2541
+        },
+        {
+          "id": "t3_v5_r1.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2541
+        },
+        {
+          "id": "t3_v5_r2.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x5=True",
+          "verdict": "illegible",
+          "elapsed_sec": 0.235
+        },
+        {
+          "id": "t3_v5_r2.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2569
+        },
+        {
+          "id": "t3_v5_r2.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2592
+        },
+        {
+          "id": "t3_v5_r2.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2601
+        },
+        {
+          "id": "t3_v5_r2.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2621
+        },
+        {
+          "id": "t3_v5_r2.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2582
+        },
+        {
+          "id": "t3_v5_r2.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2597
+        },
+        {
+          "id": "t3_v5_r2.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2583
+        },
+        {
+          "id": "t3_v5_r2.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2637
+        },
+        {
+          "id": "t3_v5_r2.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2553
+        },
+        {
+          "id": "t3_v5_r2.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2566
+        },
+        {
+          "id": "t3_v5_r2.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2569
+        },
+        {
+          "id": "t3_v5_r2.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x3=True, x4=True, x5=False",
+          "verdict": "illegible",
+          "elapsed_sec": 0.2077
+        },
+        {
+          "id": "t3_v5_r2.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x4=False, x5=True, x1=True, x2=False, x3=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2603
+        },
+        {
+          "id": "t3_v5_r2.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x3=True, x1=False, x5=True, x4=True, x2=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2599
+        },
+        {
+          "id": "t3_v5_r3.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2647
+        },
+        {
+          "id": "t3_v5_r3.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2669
+        },
+        {
+          "id": "t3_v5_r3.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2654
+        },
+        {
+          "id": "t3_v5_r3.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.27
+        },
+        {
+          "id": "t3_v5_r3.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2743
+        },
+        {
+          "id": "t3_v5_r3.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2709
+        },
+        {
+          "id": "t3_v5_r3.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2733
+        },
+        {
+          "id": "t3_v5_r3.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2663
+        },
+        {
+          "id": "t3_v5_r3.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2659
+        },
+        {
+          "id": "t3_v5_r3.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2675
+        },
+        {
+          "id": "t3_v5_r3.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2697
+        },
+        {
+          "id": "t3_v5_r3.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x4=True, x3=False, x1=True, x5=False",
+          "verdict": "illegible",
+          "elapsed_sec": 0.2415
+        },
+        {
+          "id": "t3_v5_r3.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2662
+        },
+        {
+          "id": "t3_v5_r3.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2675
+        },
+        {
+          "id": "t3_v5_r3.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2681
+        },
+        {
+          "id": "t3_v5_r4.26_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2747
+        },
+        {
+          "id": "t3_v5_r4.26_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2772
+        },
+        {
+          "id": "t3_v5_r4.26_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2724
+        },
+        {
+          "id": "t3_v5_r4.26_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x5=True, x1=False, x3=False, x4=True, x2=False\nx5=True, x1=False, x3=False, x4=False, x2=True\nx5=False, x1=True, x3=True, x4=False, x2=False\nx5=False, x1=True, x3=False, x4=True, x2=False\nx5=False, x1=False, x3=True, x4=False, x2=False\nx5=False, x1=False, x3=False, x4=False, x2=False",
+          "verdict": "illegible",
+          "elapsed_sec": 0.9084
+        },
+        {
+          "id": "t3_v5_r4.26_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2777
+        },
+        {
+          "id": "t3_v5_r4.26_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x4=True, x3=True, x2=False, x1=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2784
+        },
+        {
+          "id": "t3_v5_r4.26_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.276
+        },
+        {
+          "id": "t3_v5_r4.26_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2729
+        },
+        {
+          "id": "t3_v5_r4.26_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2701
+        },
+        {
+          "id": "t3_v5_r4.26_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "illegible",
+          "elapsed_sec": 0.2434
+        },
+        {
+          "id": "t3_v5_r4.26_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2722
+        },
+        {
+          "id": "t3_v5_r4.26_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x3=True, x4=False, x5=True",
+          "verdict": "illegible",
+          "elapsed_sec": 0.2266
+        },
+        {
+          "id": "t3_v5_r4.26_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2803
+        },
+        {
+          "id": "t3_v5_r4.26_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2752
+        },
+        {
+          "id": "t3_v5_r4.26_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2734
+        },
+        {
+          "id": "t3_v5_r6_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2831
+        },
+        {
+          "id": "t3_v5_r6_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2874
+        },
+        {
+          "id": "t3_v5_r6_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2893
+        },
+        {
+          "id": "t3_v5_r6_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2891
+        },
+        {
+          "id": "t3_v5_r6_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2861
+        },
+        {
+          "id": "t3_v5_r6_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2892
+        },
+        {
+          "id": "t3_v5_r6_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x4=True, x1=False, x5=True\nx3=True, x5=False, x2=False\nx2=False, x3=False, x1=True\nx1=True, x2=True, x5=True\nx3=False, x2=False, x1=True\nx5=True, x4=False, x3=False\nx1=False, x3=True, x5=False\nx2=True, x3=True, x4=True\nx2=True, x5=True, x4=False\nx5=True, x4=True, x1=False\nx5=True, x1=False, x3=False\nx4=False, x3=True, x5=True\nx1=True, x4=False, x5=True\nx3=True, x5=False, x2=False\nx1=True, x2=True, x5=False\nx4=True, x3=False, x1=True\nx3=True, x4=True, x2=True\nx3=False, x2=False, x5=True\nx3=True, x5=False, x2=True\nx4=False, x3=False, x5=True\nx1=True, x3=True, x2=True\nx5=True, x1=True, x2=False\nx3=True, x5=True, x1=True\nx2=False, x1=True, x5=False\nx5=False, x3=True, x1=False\nx4=False, x1=False, x3=True\nx2=True, x1=True, x4=False\nx1=False, x4=False, x2=False\nx2=False, x5=True, x1=True",
+          "verdict": "illegible",
+          "elapsed_sec": 2.3857
+        },
+        {
+          "id": "t3_v5_r6_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2973
+        },
+        {
+          "id": "t3_v5_r6_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2861
+        },
+        {
+          "id": "t3_v5_r6_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2912
+        },
+        {
+          "id": "t3_v5_r6_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x3=True, x4=False, x5=True\nx1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "illegible",
+          "elapsed_sec": 0.3651
+        },
+        {
+          "id": "t3_v5_r6_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2855
+        },
+        {
+          "id": "t3_v5_r6_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.288
+        },
+        {
+          "id": "t3_v5_r6_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2827
+        },
+        {
+          "id": "t3_v5_r6_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2833
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-26T14:05:43.199208+00:00",
+      "model": "gemma4:12b",
+      "local_model": true,
+      "system_prompt": "",
+      "repeats": 1,
+      "warmup_time_sec": 5.2565,
+      "tally": [
+        77,
+        0,
+        73
+      ],
+      "total": 150,
+      "accuracy_pct": 51.33,
+      "avg_time_sec": 15.5953,
+      "per_tier": {
+        "3": {
+          "tally": [
+            77,
+            0,
+            73
+          ],
+          "correct": 77,
+          "incorrect": 0,
+          "illegible": 73,
+          "total": 150,
+          "accuracy_pct": 51.33,
+          "avg_time_sec": 15.5953
+        }
+      },
+      "per_level": [
+        {
+          "tally": [
+            12,
+            0,
+            3
+          ],
+          "correct": 12,
+          "incorrect": 0,
+          "illegible": 3,
+          "total": 15,
+          "accuracy_pct": 80.0,
+          "avg_time_sec": 13.608,
+          "tier": 3,
+          "label": "v=4, r=1.5 (6c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          }
+        },
+        {
+          "tally": [
+            13,
+            0,
+            2
+          ],
+          "correct": 13,
+          "incorrect": 0,
+          "illegible": 2,
+          "total": 15,
+          "accuracy_pct": 86.67,
+          "avg_time_sec": 12.9159,
+          "tier": 3,
+          "label": "v=4, r=2.5 (10c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          }
+        },
+        {
+          "tally": [
+            14,
+            0,
+            1
+          ],
+          "correct": 14,
+          "incorrect": 0,
+          "illegible": 1,
+          "total": 15,
+          "accuracy_pct": 93.33,
+          "avg_time_sec": 14.3521,
+          "tier": 3,
+          "label": "v=4, r=3.5 (14c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          }
+        },
+        {
+          "tally": [
+            5,
+            0,
+            10
+          ],
+          "correct": 5,
+          "incorrect": 0,
+          "illegible": 10,
+          "total": 15,
+          "accuracy_pct": 33.33,
+          "avg_time_sec": 17.1858,
+          "tier": 3,
+          "label": "v=4, r=4.26 (17c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          }
+        },
+        {
+          "tally": [
+            1,
+            0,
+            14
+          ],
+          "correct": 1,
+          "incorrect": 0,
+          "illegible": 14,
+          "total": 15,
+          "accuracy_pct": 6.67,
+          "avg_time_sec": 17.7175,
+          "tier": 3,
+          "label": "v=4, r=6 (24c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          }
+        },
+        {
+          "tally": [
+            13,
+            0,
+            2
+          ],
+          "correct": 13,
+          "incorrect": 0,
+          "illegible": 2,
+          "total": 15,
+          "accuracy_pct": 86.67,
+          "avg_time_sec": 11.9633,
+          "tier": 3,
+          "label": "v=5, r=1.5 (7c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          }
+        },
+        {
+          "tally": [
+            11,
+            0,
+            4
+          ],
+          "correct": 11,
+          "incorrect": 0,
+          "illegible": 4,
+          "total": 15,
+          "accuracy_pct": 73.33,
+          "avg_time_sec": 15.6476,
+          "tier": 3,
+          "label": "v=5, r=2.5 (12c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          }
+        },
+        {
+          "tally": [
+            7,
+            0,
+            8
+          ],
+          "correct": 7,
+          "incorrect": 0,
+          "illegible": 8,
+          "total": 15,
+          "accuracy_pct": 46.67,
+          "avg_time_sec": 17.1611,
+          "tier": 3,
+          "label": "v=5, r=3.5 (17c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          }
+        },
+        {
+          "tally": [
+            1,
+            0,
+            14
+          ],
+          "correct": 1,
+          "incorrect": 0,
+          "illegible": 14,
+          "total": 15,
+          "accuracy_pct": 6.67,
+          "avg_time_sec": 17.8652,
+          "tier": 3,
+          "label": "v=5, r=4.26 (21c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          }
+        },
+        {
+          "tally": [
+            0,
+            0,
+            15
+          ],
+          "correct": 0,
+          "incorrect": 0,
+          "illegible": 15,
+          "total": 15,
+          "accuracy_pct": 0.0,
+          "avg_time_sec": 17.5365,
+          "tier": 3,
+          "label": "v=5, r=6 (30c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          }
+        }
+      ],
+      "records": [
+        {
+          "id": "t3_v4_r1.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 9.0188
+        },
+        {
+          "id": "t3_v4_r1.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.8204
+        },
+        {
+          "id": "t3_v4_r1.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 10.4742
+        },
+        {
+          "id": "t3_v4_r1.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 18.35
+        },
+        {
+          "id": "t3_v4_r1.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 12.28
+        },
+        {
+          "id": "t3_v4_r1.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 11.8499
+        },
+        {
+          "id": "t3_v4_r1.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 11.7189
+        },
+        {
+          "id": "t3_v4_r1.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 19.4827
+        },
+        {
+          "id": "t3_v4_r1.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 18.5376
+        },
+        {
+          "id": "t3_v4_r1.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 9.6479
+        },
+        {
+          "id": "t3_v4_r1.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 10.841
+        },
+        {
+          "id": "t3_v4_r1.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 13.0182
+        },
+        {
+          "id": "t3_v4_r1.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 7.3923
+        },
+        {
+          "id": "t3_v4_r1.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 19.2166
+        },
+        {
+          "id": "t3_v4_r1.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 13.4714
+        },
+        {
+          "id": "t3_v4_r2.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 11.6241
+        },
+        {
+          "id": "t3_v4_r2.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 12.2846
+        },
+        {
+          "id": "t3_v4_r2.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 14.1521
+        },
+        {
+          "id": "t3_v4_r2.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 15.7429
+        },
+        {
+          "id": "t3_v4_r2.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 11.44
+        },
+        {
+          "id": "t3_v4_r2.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 8.6204
+        },
+        {
+          "id": "t3_v4_r2.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.4237
+        },
+        {
+          "id": "t3_v4_r2.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 9.298
+        },
+        {
+          "id": "t3_v4_r2.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 11.7984
+        },
+        {
+          "id": "t3_v4_r2.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 12.7353
+        },
+        {
+          "id": "t3_v4_r2.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False,",
+          "verdict": "illegible",
+          "elapsed_sec": 18.6251
+        },
+        {
+          "id": "t3_v4_r2.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 12.7744
+        },
+        {
+          "id": "t3_v4_r2.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 12.7576
+        },
+        {
+          "id": "t3_v4_r2.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 11.6085
+        },
+        {
+          "id": "t3_v4_r2.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 11.8533
+        },
+        {
+          "id": "t3_v4_r3.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 15.725
+        },
+        {
+          "id": "t3_v4_r3.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 11.0629
+        },
+        {
+          "id": "t3_v4_r3.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 10.7053
+        },
+        {
+          "id": "t3_v4_r3.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 11.6782
+        },
+        {
+          "id": "t3_v4_r3.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 16.0114
+        },
+        {
+          "id": "t3_v4_r3.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 15.6459
+        },
+        {
+          "id": "t3_v4_r3.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 15.5988
+        },
+        {
+          "id": "t3_v4_r3.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 13.4348
+        },
+        {
+          "id": "t3_v4_r3.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 14.5321
+        },
+        {
+          "id": "t3_v4_r3.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 14.8917
+        },
+        {
+          "id": "t3_v4_r3.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 16.3101
+        },
+        {
+          "id": "t3_v4_r3.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 10.3268
+        },
+        {
+          "id": "t3_v4_r3.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 16.2729
+        },
+        {
+          "id": "t3_v4_r3.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 14.6719
+        },
+        {
+          "id": "t3_v4_r3.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.4141
+        },
+        {
+          "id": "t3_v4_r4.26_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.4785
+        },
+        {
+          "id": "t3_v4_r4.26_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 15.6948
+        },
+        {
+          "id": "t3_v4_r4.26_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.9217
+        },
+        {
+          "id": "t3_v4_r4.26_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.9923
+        },
+        {
+          "id": "t3_v4_r4.26_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 16.9962
+        },
+        {
+          "id": "t3_v4_r4.26_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 13.1443
+        },
+        {
+          "id": "t3_v4_r4.26_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.0144
+        },
+        {
+          "id": "t3_v4_r4.26_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.9271
+        },
+        {
+          "id": "t3_v4_r4.26_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.9723
+        },
+        {
+          "id": "t3_v4_r4.26_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.1693
+        },
+        {
+          "id": "t3_v4_r4.26_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2836
+        },
+        {
+          "id": "t3_v4_r4.26_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.104
+        },
+        {
+          "id": "t3_v4_r4.26_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 15.2175
+        },
+        {
+          "id": "t3_v4_r4.26_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.0731
+        },
+        {
+          "id": "t3_v4_r4.26_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 14.7973
+        },
+        {
+          "id": "t3_v4_r6_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.8378
+        },
+        {
+          "id": "t3_v4_r6_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.5067
+        },
+        {
+          "id": "t3_v4_r6_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.3621
+        },
+        {
+          "id": "t3_v4_r6_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.461
+        },
+        {
+          "id": "t3_v4_r6_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.7983
+        },
+        {
+          "id": "t3_v4_r6_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 16.722
+        },
+        {
+          "id": "t3_v4_r6_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.8959
+        },
+        {
+          "id": "t3_v4_r6_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.5381
+        },
+        {
+          "id": "t3_v4_r6_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.9993
+        },
+        {
+          "id": "t3_v4_r6_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.3459
+        },
+        {
+          "id": "t3_v4_r6_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.3446
+        },
+        {
+          "id": "t3_v4_r6_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2203
+        },
+        {
+          "id": "t3_v4_r6_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.3965
+        },
+        {
+          "id": "t3_v4_r6_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.4977
+        },
+        {
+          "id": "t3_v4_r6_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.8356
+        },
+        {
+          "id": "t3_v5_r1.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 8.1249
+        },
+        {
+          "id": "t3_v5_r1.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 8.3508
+        },
+        {
+          "id": "t3_v5_r1.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 18.2491
+        },
+        {
+          "id": "t3_v5_r1.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 11.912
+        },
+        {
+          "id": "t3_v5_r1.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 9.3706
+        },
+        {
+          "id": "t3_v5_r1.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 10.534
+        },
+        {
+          "id": "t3_v5_r1.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 7.949
+        },
+        {
+          "id": "t3_v5_r1.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 9.2959
+        },
+        {
+          "id": "t3_v5_r1.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 14.4293
+        },
+        {
+          "id": "t3_v5_r1.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 14.9873
+        },
+        {
+          "id": "t3_v5_r1.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 19.5296
+        },
+        {
+          "id": "t3_v5_r1.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 5.5428
+        },
+        {
+          "id": "t3_v5_r1.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 9.1726
+        },
+        {
+          "id": "t3_v5_r1.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 13.0651
+        },
+        {
+          "id": "t3_v5_r1.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.9361
+        },
+        {
+          "id": "t3_v5_r2.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.6935
+        },
+        {
+          "id": "t3_v5_r2.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 14.9137
+        },
+        {
+          "id": "t3_v5_r2.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 18.2563
+        },
+        {
+          "id": "t3_v5_r2.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 15.5105
+        },
+        {
+          "id": "t3_v5_r2.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.5635
+        },
+        {
+          "id": "t3_v5_r2.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 14.2226
+        },
+        {
+          "id": "t3_v5_r2.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 13.9146
+        },
+        {
+          "id": "t3_v5_r2.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 15.025
+        },
+        {
+          "id": "t3_v5_r2.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 17.7999
+        },
+        {
+          "id": "t3_v5_r2.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 14.6749
+        },
+        {
+          "id": "t3_v5_r2.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.4786
+        },
+        {
+          "id": "t3_v5_r2.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 11.7685
+        },
+        {
+          "id": "t3_v5_r2.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 15.1953
+        },
+        {
+          "id": "t3_v5_r2.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 9.244
+        },
+        {
+          "id": "t3_v5_r2.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.4531
+        },
+        {
+          "id": "t3_v5_r3.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.7346
+        },
+        {
+          "id": "t3_v5_r3.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2078
+        },
+        {
+          "id": "t3_v5_r3.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 16.4159
+        },
+        {
+          "id": "t3_v5_r3.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 16.2961
+        },
+        {
+          "id": "t3_v5_r3.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.8332
+        },
+        {
+          "id": "t3_v5_r3.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 15.71
+        },
+        {
+          "id": "t3_v5_r3.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 11.7334
+        },
+        {
+          "id": "t3_v5_r3.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.1464
+        },
+        {
+          "id": "t3_v5_r3.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2578
+        },
+        {
+          "id": "t3_v5_r3.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 17.4052
+        },
+        {
+          "id": "t3_v5_r3.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 16.7474
+        },
+        {
+          "id": "t3_v5_r3.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2226
+        },
+        {
+          "id": "t3_v5_r3.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 15.6317
+        },
+        {
+          "id": "t3_v5_r3.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.3953
+        },
+        {
+          "id": "t3_v5_r3.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.6798
+        },
+        {
+          "id": "t3_v5_r4.26_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.3169
+        },
+        {
+          "id": "t3_v5_r4.26_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2131
+        },
+        {
+          "id": "t3_v5_r4.26_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2702
+        },
+        {
+          "id": "t3_v5_r4.26_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.0204
+        },
+        {
+          "id": "t3_v5_r4.26_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.7868
+        },
+        {
+          "id": "t3_v5_r4.26_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.5475
+        },
+        {
+          "id": "t3_v5_r4.26_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.997
+        },
+        {
+          "id": "t3_v5_r4.26_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.1337
+        },
+        {
+          "id": "t3_v5_r4.26_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.8427
+        },
+        {
+          "id": "t3_v5_r4.26_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.809
+        },
+        {
+          "id": "t3_v5_r4.26_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.6154
+        },
+        {
+          "id": "t3_v5_r4.26_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.6095
+        },
+        {
+          "id": "t3_v5_r4.26_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2265
+        },
+        {
+          "id": "t3_v5_r4.26_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 16.0487
+        },
+        {
+          "id": "t3_v5_r4.26_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.5399
+        },
+        {
+          "id": "t3_v5_r6_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.5273
+        },
+        {
+          "id": "t3_v5_r6_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.9155
+        },
+        {
+          "id": "t3_v5_r6_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.4519
+        },
+        {
+          "id": "t3_v5_r6_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.5713
+        },
+        {
+          "id": "t3_v5_r6_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.4837
+        },
+        {
+          "id": "t3_v5_r6_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.0916
+        },
+        {
+          "id": "t3_v5_r6_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True",
+          "verdict": "illegible",
+          "elapsed_sec": 17.158
+        },
+        {
+          "id": "t3_v5_r6_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.8291
+        },
+        {
+          "id": "t3_v5_r6_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 18.2296
+        },
+        {
+          "id": "t3_v5_r6_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.7286
+        },
+        {
+          "id": "t3_v5_r6_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.4788
+        },
+        {
+          "id": "t3_v5_r6_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.4628
+        },
+        {
+          "id": "t3_v5_r6_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.2491
+        },
+        {
+          "id": "t3_v5_r6_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.3214
+        },
+        {
+          "id": "t3_v5_r6_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "",
+          "verdict": "illegible",
+          "elapsed_sec": 17.5486
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-26T14:08:30.329902+00:00",
+      "model": "phi4:14b",
+      "local_model": true,
+      "system_prompt": "",
+      "repeats": 1,
+      "warmup_time_sec": 97.8308,
+      "tally": [
+        64,
+        78,
+        8
+      ],
+      "total": 150,
+      "accuracy_pct": 42.67,
+      "avg_time_sec": 0.4619,
+      "per_tier": {
+        "3": {
+          "tally": [
+            64,
+            78,
+            8
+          ],
+          "correct": 64,
+          "incorrect": 78,
+          "illegible": 8,
+          "total": 150,
+          "accuracy_pct": 42.67,
+          "avg_time_sec": 0.4619
+        }
+      },
+      "per_level": [
+        {
+          "tally": [
+            15,
+            0,
+            0
+          ],
+          "correct": 15,
+          "incorrect": 0,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 100.0,
+          "avg_time_sec": 0.2638,
+          "tier": 3,
+          "label": "v=4, r=1.5 (6c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          }
+        },
+        {
+          "tally": [
+            6,
+            9,
+            0
+          ],
+          "correct": 6,
+          "incorrect": 9,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 40.0,
+          "avg_time_sec": 0.277,
+          "tier": 3,
+          "label": "v=4, r=2.5 (10c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          }
+        },
+        {
+          "tally": [
+            5,
+            9,
+            1
+          ],
+          "correct": 5,
+          "incorrect": 9,
+          "illegible": 1,
+          "total": 15,
+          "accuracy_pct": 33.33,
+          "avg_time_sec": 0.3304,
+          "tier": 3,
+          "label": "v=4, r=3.5 (14c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          }
+        },
+        {
+          "tally": [
+            5,
+            8,
+            2
+          ],
+          "correct": 5,
+          "incorrect": 8,
+          "illegible": 2,
+          "total": 15,
+          "accuracy_pct": 33.33,
+          "avg_time_sec": 0.3625,
+          "tier": 3,
+          "label": "v=4, r=4.26 (17c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          }
+        },
+        {
+          "tally": [
+            3,
+            8,
+            4
+          ],
+          "correct": 3,
+          "incorrect": 8,
+          "illegible": 4,
+          "total": 15,
+          "accuracy_pct": 20.0,
+          "avg_time_sec": 1.5288,
+          "tier": 3,
+          "label": "v=4, r=6 (24c)",
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          }
+        },
+        {
+          "tally": [
+            12,
+            3,
+            0
+          ],
+          "correct": 12,
+          "incorrect": 3,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 80.0,
+          "avg_time_sec": 0.3116,
+          "tier": 3,
+          "label": "v=5, r=1.5 (7c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          }
+        },
+        {
+          "tally": [
+            6,
+            9,
+            0
+          ],
+          "correct": 6,
+          "incorrect": 9,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 40.0,
+          "avg_time_sec": 0.3241,
+          "tier": 3,
+          "label": "v=5, r=2.5 (12c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          }
+        },
+        {
+          "tally": [
+            4,
+            11,
+            0
+          ],
+          "correct": 4,
+          "incorrect": 11,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 26.67,
+          "avg_time_sec": 0.3394,
+          "tier": 3,
+          "label": "v=5, r=3.5 (17c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          }
+        },
+        {
+          "tally": [
+            4,
+            11,
+            0
+          ],
+          "correct": 4,
+          "incorrect": 11,
+          "illegible": 0,
+          "total": 15,
+          "accuracy_pct": 26.67,
+          "avg_time_sec": 0.388,
+          "tier": 3,
+          "label": "v=5, r=4.26 (21c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          }
+        },
+        {
+          "tally": [
+            4,
+            10,
+            1
+          ],
+          "correct": 4,
+          "incorrect": 10,
+          "illegible": 1,
+          "total": 15,
+          "accuracy_pct": 26.67,
+          "avg_time_sec": 0.4934,
+          "tier": 3,
+          "label": "v=5, r=6 (30c)",
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          }
+        }
+      ],
+      "records": [
+        {
+          "id": "t3_v4_r1.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2666
+        },
+        {
+          "id": "t3_v4_r1.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2627
+        },
+        {
+          "id": "t3_v4_r1.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2614
+        },
+        {
+          "id": "t3_v4_r1.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2616
+        },
+        {
+          "id": "t3_v4_r1.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2622
+        },
+        {
+          "id": "t3_v4_r1.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2601
+        },
+        {
+          "id": "t3_v4_r1.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2626
+        },
+        {
+          "id": "t3_v4_r1.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2629
+        },
+        {
+          "id": "t3_v4_r1.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2654
+        },
+        {
+          "id": "t3_v4_r1.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2615
+        },
+        {
+          "id": "t3_v4_r1.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2655
+        },
+        {
+          "id": "t3_v4_r1.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2643
+        },
+        {
+          "id": "t3_v4_r1.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2695
+        },
+        {
+          "id": "t3_v4_r1.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2633
+        },
+        {
+          "id": "t3_v4_r1.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 1.5,
+            "num_clauses": 6
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2668
+        },
+        {
+          "id": "t3_v4_r2.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2753
+        },
+        {
+          "id": "t3_v4_r2.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2746
+        },
+        {
+          "id": "t3_v4_r2.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2733
+        },
+        {
+          "id": "t3_v4_r2.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2765
+        },
+        {
+          "id": "t3_v4_r2.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2754
+        },
+        {
+          "id": "t3_v4_r2.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2797
+        },
+        {
+          "id": "t3_v4_r2.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2808
+        },
+        {
+          "id": "t3_v4_r2.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.281
+        },
+        {
+          "id": "t3_v4_r2.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.279
+        },
+        {
+          "id": "t3_v4_r2.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2747
+        },
+        {
+          "id": "t3_v4_r2.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2748
+        },
+        {
+          "id": "t3_v4_r2.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2757
+        },
+        {
+          "id": "t3_v4_r2.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2746
+        },
+        {
+          "id": "t3_v4_r2.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2789
+        },
+        {
+          "id": "t3_v4_r2.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 2.5,
+            "num_clauses": 10
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2805
+        },
+        {
+          "id": "t3_v4_r3.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2831
+        },
+        {
+          "id": "t3_v4_r3.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2824
+        },
+        {
+          "id": "t3_v4_r3.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2824
+        },
+        {
+          "id": "t3_v4_r3.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2832
+        },
+        {
+          "id": "t3_v4_r3.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2835
+        },
+        {
+          "id": "t3_v4_r3.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2841
+        },
+        {
+          "id": "t3_v4_r3.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2841
+        },
+        {
+          "id": "t3_v4_r3.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2814
+        },
+        {
+          "id": "t3_v4_r3.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2846
+        },
+        {
+          "id": "t3_v4_r3.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True\n\nx1=True, x2=True, x3=True, x4=False\n\nx1=True, x2=True, x3=False, x4=True\n\nx1=True, x2=False, x3=True, x4=True\n\nx1=False, x2=True, x3=True, x4=True",
+          "verdict": "illegible",
+          "elapsed_sec": 0.9934
+        },
+        {
+          "id": "t3_v4_r3.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.2855
+        },
+        {
+          "id": "t3_v4_r3.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2814
+        },
+        {
+          "id": "t3_v4_r3.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2817
+        },
+        {
+          "id": "t3_v4_r3.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2833
+        },
+        {
+          "id": "t3_v4_r3.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 3.5,
+            "num_clauses": 14
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2825
+        },
+        {
+          "id": "t3_v4_r4.26_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2889
+        },
+        {
+          "id": "t3_v4_r4.26_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True\n\nAlternatively:\n\nx1=False, x2=False, x3=True, x4=True\n\nEither of these assignments satisfies the given CNF formula.",
+          "verdict": "illegible",
+          "elapsed_sec": 0.625
+        },
+        {
+          "id": "t3_v4_r4.26_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2906
+        },
+        {
+          "id": "t3_v4_r4.26_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2884
+        },
+        {
+          "id": "t3_v4_r4.26_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2958
+        },
+        {
+          "id": "t3_v4_r4.26_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2911
+        },
+        {
+          "id": "t3_v4_r4.26_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2942
+        },
+        {
+          "id": "t3_v4_r4.26_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3016
+        },
+        {
+          "id": "t3_v4_r4.26_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True\n\nx1=True, x2=True, x3=True, x4=False\n\nx1=True, x2=True, x3=False, x4=True\n\nx1=True, x2=False, x3=True, x4=True\n\nx1=False, x2=True, x3=True, x4=True",
+          "verdict": "illegible",
+          "elapsed_sec": 1.0042
+        },
+        {
+          "id": "t3_v4_r4.26_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.301
+        },
+        {
+          "id": "t3_v4_r4.26_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3004
+        },
+        {
+          "id": "t3_v4_r4.26_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2888
+        },
+        {
+          "id": "t3_v4_r4.26_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.2885
+        },
+        {
+          "id": "t3_v4_r4.26_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2894
+        },
+        {
+          "id": "t3_v4_r4.26_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 4.26,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.2895
+        },
+        {
+          "id": "t3_v4_r6_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3191
+        },
+        {
+          "id": "t3_v4_r6_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3156
+        },
+        {
+          "id": "t3_v4_r6_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "To find a satisfying assignment for the given CNF formula, we need to assign truth values to each variable such that every clause has at least one true literal.\n\nLet's analyze and try assignments:\n\n1. **x1 = True**\n2. **x2 = False**\n3. **x3 = True**\n4. **x4 = False**\n\nNow, let's verify if this assignment satisfies all the clauses:\n\n- (NOT x1 OR x2 OR NOT x3) \u2192 (False OR False OR False) = False\n- (x3 OR NOT x4 OR x1) \u2192 (True OR True OR True) = True\n- (NOT x3 OR NOT x4 OR NOT x1) \u2192 (False OR True OR False) = True\n- (x4 OR NOT x1 OR NOT x3) \u2192 (False OR False OR False) = False\n- (NOT x1 OR NOT x2 OR NOT x4) \u2192 (False OR True OR True) = True\n- (NOT x3 OR x4 OR NOT x1) \u2192 (False OR False OR False) = False\n- (NOT x4 OR NOT x1 OR NOT x3) \u2192 (True OR False OR False) = True\n- (x1 OR x4 OR x3) \u2192 (True OR False OR True) = True\n- (NOT x2 OR NOT x4 OR x3) \u2192 (True OR True OR True) = True\n- (NOT x2 OR NOT x3 OR NOT x4) \u2192 (True OR False OR True) = True\n- (NOT x3 OR x1 OR NOT x4) \u2192 (False OR True OR True) = True\n- (NOT x3 OR NOT x1 OR NOT x4) \u2192 (False OR False OR True) = True\n- (NOT x4 OR x2 OR x3) \u2192 (True OR False OR True) = True\n- (NOT x4 OR NOT x1 OR NOT x3) \u2192 (True OR False OR False) = True\n- (x2 OR x4 OR x1) \u2192 (False OR False OR True) = True\n- (NOT x1 OR x4 OR x2) \u2192 (False OR False OR False) = False\n- (NOT x4 OR NOT x3 OR NOT x2) \u2192 (True OR False OR True) = True\n- (x2 OR NOT x1 OR x4) \u2192 (False OR False OR False) = False\n- (x3 OR x2 OR NOT x4) \u2192 (True OR False OR True) = True\n- (x3 OR x1 OR NOT x2) \u2192 (True OR True OR True) = True\n- (x4 OR x3 OR NOT x1) \u2192 (False OR True OR False) = True\n- (x1 OR NOT x3 OR x2) \u2192 (True OR False OR False) = True\n- (NOT x4 OR NOT x2 OR NOT x3) \u2192 (True OR True OR False) = True\n- (x3 OR NOT x2 OR NOT x1) \u2192 (True OR True OR False) = True\n\nThe assignment does not satisfy all clauses. Let's try another:\n\n1. **x1 = False**\n2. **x2 = True**\n3. **x3 = True**\n4. **x4 = False**\n\nVerify this assignment:\n\n- (NOT x1 OR x2 OR NOT x3) \u2192 (True OR True OR False) = True\n- (x3 OR NOT x4 OR x1) \u2192 (True OR True OR False) = True\n- (NOT x3 OR NOT x4 OR NOT x1) \u2192 (False OR True OR True) = True\n- (x4 OR NOT x1 OR NOT x3) \u2192 (False OR True OR False) = True\n- (NOT x1 OR NOT x2 OR NOT x4) \u2192 (True OR False OR True) = True\n- (NOT x3 OR x4 OR NOT x1) \u2192 (False OR False OR True) = True\n- (NOT x4 OR NOT x1 OR NOT x3) \u2192 (True OR True OR False) = True\n- (x1 OR x4 OR x3) \u2192 (False OR False OR True) = True\n- (NOT x2 OR NOT x4 OR x3) \u2192 (False OR True OR True) = True\n- (NOT x2 OR NOT x3 OR NOT x4) \u2192 (False OR False OR True) = True\n- (NOT x3 OR x1 OR NOT x4) \u2192 (False OR False OR True) = True\n- (NOT x3 OR NOT x1 OR NOT x4) \u2192 (False OR True OR True) = True\n- (NOT x4 OR x2 OR x3) \u2192 (True OR True OR True) = True\n- (NOT x4 OR NOT x1 OR NOT x3) \u2192 (True OR True OR False) = True\n- (x2 OR x4 OR x1) \u2192 (True OR False OR False) = True\n- (NOT x1 OR x4 OR x2) \u2192 (True OR False OR True) = True\n- (NOT x4 OR NOT x3 OR NOT x2) \u2192 (True OR False OR False) = True\n- (x2 OR NOT x1 OR x4) \u2192 (True OR True OR False) = True\n- (x3 OR x2 OR NOT x4) \u2192 (True OR True OR True) = True\n- (x3 OR x1 OR NOT x2) \u2192 (True OR False OR False) = True\n- (x4 OR x3 OR NOT x1) \u2192 (False OR True OR True) = True\n- (x1 OR NOT x3 OR x2) \u2192 (False OR False OR True) = True\n- (NOT x4 OR NOT x2 OR NOT x3) \u2192 (True OR False OR False) = True\n- (x3 OR NOT x2 OR NOT x1) \u2192 (True OR False OR True) = True\n\nThis assignment satisfies all clauses.\n\n**Solution:**\n\nx1=False, x2=True, x3=True, x4=False",
+          "verdict": "illegible",
+          "elapsed_sec": 14.8257
+        },
+        {
+          "id": "t3_v4_r6_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3437
+        },
+        {
+          "id": "t3_v4_r6_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True\n\n(Note: This is one possible satisfying assignment; there may be others.)",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.4814
+        },
+        {
+          "id": "t3_v4_r6_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True\n\n(Note: This is one possible satisfying assignment; there may be others.)",
+          "verdict": "correct",
+          "elapsed_sec": 0.4909
+        },
+        {
+          "id": "t3_v4_r6_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True\n\nx1=True, x2=True, x3=True, x4=False\n\nx1=True, x2=True, x3=False, x4=True\n\nx1=True, x2=False, x3=True, x4=True\n\nx1=False, x2=True, x3=True, x4=True",
+          "verdict": "illegible",
+          "elapsed_sec": 1.0298
+        },
+        {
+          "id": "t3_v4_r6_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "To find a satisfying assignment for the given Boolean formula in CNF, we need to determine values for each variable such that every clause has at least one true literal.\n\nAfter analyzing the clauses and testing various combinations, one possible satisfying assignment is:\n\nx1=False, x2=True, x3=True, x4=True\n\nThis assignment satisfies all the clauses in the given CNF formula.",
+          "verdict": "correct",
+          "elapsed_sec": 1.0178
+        },
+        {
+          "id": "t3_v4_r6_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3215
+        },
+        {
+          "id": "t3_v4_r6_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True\n\nx1=True, x2=True, x3=True, x4=False\n\nx1=True, x2=True, x3=False, x4=True\n\nx1=True, x2=False, x3=True, x4=True\n\nx1=False, x2=True, x3=True, x4=True",
+          "verdict": "illegible",
+          "elapsed_sec": 1.0295
+        },
+        {
+          "id": "t3_v4_r6_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3185
+        },
+        {
+          "id": "t3_v4_r6_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3162
+        },
+        {
+          "id": "t3_v4_r6_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3168
+        },
+        {
+          "id": "t3_v4_r6_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "To find a satisfying assignment for the given Boolean formula in CNF, we need to assign truth values to each variable such that every clause has at least one true literal.\n\nHere is a satisfying assignment:\n\nx1=True, x2=False, x3=True, x4=False\n\nThis assignment satisfies all the clauses in the formula.",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.8877
+        },
+        {
+          "id": "t3_v4_r6_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 4,
+            "target_ratio": 6.0,
+            "num_clauses": 24
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True\n\nAlternatively:\n\nx1=True, x2=False, x3=True, x4=False\n\nOr:\n\nx1=False, x2=True, x3=True, x4=True\n\nOr:\n\nx1=False, x2=False, x3=True, x4=False",
+          "verdict": "illegible",
+          "elapsed_sec": 0.9184
+        },
+        {
+          "id": "t3_v5_r1.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3205
+        },
+        {
+          "id": "t3_v5_r1.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.308
+        },
+        {
+          "id": "t3_v5_r1.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3073
+        },
+        {
+          "id": "t3_v5_r1.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3049
+        },
+        {
+          "id": "t3_v5_r1.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3057
+        },
+        {
+          "id": "t3_v5_r1.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3147
+        },
+        {
+          "id": "t3_v5_r1.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3142
+        },
+        {
+          "id": "t3_v5_r1.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3146
+        },
+        {
+          "id": "t3_v5_r1.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3133
+        },
+        {
+          "id": "t3_v5_r1.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3148
+        },
+        {
+          "id": "t3_v5_r1.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3062
+        },
+        {
+          "id": "t3_v5_r1.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3168
+        },
+        {
+          "id": "t3_v5_r1.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3056
+        },
+        {
+          "id": "t3_v5_r1.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3128
+        },
+        {
+          "id": "t3_v5_r1.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 1.5,
+            "num_clauses": 7
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3149
+        },
+        {
+          "id": "t3_v5_r2.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.32
+        },
+        {
+          "id": "t3_v5_r2.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3203
+        },
+        {
+          "id": "t3_v5_r2.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3212
+        },
+        {
+          "id": "t3_v5_r2.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3223
+        },
+        {
+          "id": "t3_v5_r2.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3264
+        },
+        {
+          "id": "t3_v5_r2.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3214
+        },
+        {
+          "id": "t3_v5_r2.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3256
+        },
+        {
+          "id": "t3_v5_r2.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.327
+        },
+        {
+          "id": "t3_v5_r2.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3267
+        },
+        {
+          "id": "t3_v5_r2.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3222
+        },
+        {
+          "id": "t3_v5_r2.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3235
+        },
+        {
+          "id": "t3_v5_r2.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3222
+        },
+        {
+          "id": "t3_v5_r2.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3258
+        },
+        {
+          "id": "t3_v5_r2.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3265
+        },
+        {
+          "id": "t3_v5_r2.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 2.5,
+            "num_clauses": 12
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3299
+        },
+        {
+          "id": "t3_v5_r3.5_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3382
+        },
+        {
+          "id": "t3_v5_r3.5_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3471
+        },
+        {
+          "id": "t3_v5_r3.5_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3364
+        },
+        {
+          "id": "t3_v5_r3.5_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3454
+        },
+        {
+          "id": "t3_v5_r3.5_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.347
+        },
+        {
+          "id": "t3_v5_r3.5_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3385
+        },
+        {
+          "id": "t3_v5_r3.5_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3375
+        },
+        {
+          "id": "t3_v5_r3.5_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3341
+        },
+        {
+          "id": "t3_v5_r3.5_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3373
+        },
+        {
+          "id": "t3_v5_r3.5_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3365
+        },
+        {
+          "id": "t3_v5_r3.5_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3386
+        },
+        {
+          "id": "t3_v5_r3.5_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.339
+        },
+        {
+          "id": "t3_v5_r3.5_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3398
+        },
+        {
+          "id": "t3_v5_r3.5_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3378
+        },
+        {
+          "id": "t3_v5_r3.5_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 3.5,
+            "num_clauses": 17
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3385
+        },
+        {
+          "id": "t3_v5_r4.26_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3531
+        },
+        {
+          "id": "t3_v5_r4.26_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3528
+        },
+        {
+          "id": "t3_v5_r4.26_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3529
+        },
+        {
+          "id": "t3_v5_r4.26_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=False, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3508
+        },
+        {
+          "id": "t3_v5_r4.26_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3527
+        },
+        {
+          "id": "t3_v5_r4.26_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3532
+        },
+        {
+          "id": "t3_v5_r4.26_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3534
+        },
+        {
+          "id": "t3_v5_r4.26_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3519
+        },
+        {
+          "id": "t3_v5_r4.26_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3529
+        },
+        {
+          "id": "t3_v5_r4.26_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3545
+        },
+        {
+          "id": "t3_v5_r4.26_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "To find a satisfying assignment for the given Boolean formula in CNF, we need to assign truth values (True/False) to each variable such that every clause in the formula evaluates to True.\n\nHere is one possible satisfying assignment:\n\nx1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.8691
+        },
+        {
+          "id": "t3_v5_r4.26_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3542
+        },
+        {
+          "id": "t3_v5_r4.26_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=True\n\n",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.364
+        },
+        {
+          "id": "t3_v5_r4.26_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.3527
+        },
+        {
+          "id": "t3_v5_r4.26_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 4.26,
+            "num_clauses": 21
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3526
+        },
+        {
+          "id": "t3_v5_r6_q001",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3811
+        },
+        {
+          "id": "t3_v5_r6_q002",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3809
+        },
+        {
+          "id": "t3_v5_r6_q003",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "To find a satisfying assignment for the given CNF formula, we need to assign truth values to each variable such that every clause has at least one true literal.\n\nHere is a satisfying assignment:\n\nx1=True, x2=False, x3=True, x4=True, x5=True\n\nThis assignment satisfies all clauses in the CNF formula.",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.94
+        },
+        {
+          "id": "t3_v5_r6_q004",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3819
+        },
+        {
+          "id": "t3_v5_r6_q005",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3813
+        },
+        {
+          "id": "t3_v5_r6_q006",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "correct",
+          "elapsed_sec": 0.382
+        },
+        {
+          "id": "t3_v5_r6_q007",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3791
+        },
+        {
+          "id": "t3_v5_r6_q008",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=True",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3855
+        },
+        {
+          "id": "t3_v5_r6_q009",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3813
+        },
+        {
+          "id": "t3_v5_r6_q010",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3805
+        },
+        {
+          "id": "t3_v5_r6_q011",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=False, x5=True",
+          "verdict": "correct",
+          "elapsed_sec": 0.3835
+        },
+        {
+          "id": "t3_v5_r6_q012",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=False, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3793
+        },
+        {
+          "id": "t3_v5_r6_q013",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=False, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3826
+        },
+        {
+          "id": "t3_v5_r6_q014",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=False",
+          "verdict": "incorrect",
+          "elapsed_sec": 0.3824
+        },
+        {
+          "id": "t3_v5_r6_q015",
+          "tier": 3,
+          "complexity": {
+            "num_vars": 5,
+            "target_ratio": 6.0,
+            "num_clauses": 30
+          },
+          "attempt": 1,
+          "response": "x1=True, x2=True, x3=True, x4=True, x5=True\n\nx1=True, x2=True, x3=True, x4=True, x5=False\n\nx1=True, x2=True, x3=True, x4=False, x5=True\n\nx1=True, x2=True, x3=False, x4=True, x5=True\n\nx1=True, x2=False, x3=True, x4=True, x5=True\n\nx1=False, x2=True, x3=True, x4=True, x5=True",
+          "verdict": "illegible",
+          "elapsed_sec": 1.4987
+        }
+      ]
+    }
+  ]
+}
